@@ -1,9 +1,8 @@
 {
-    "parent": "block/orientable_bottom_top",
-    "textures": {
-        "top": "blocks/pumpkin_top",
-        "bottom": "blocks/pumpkin_bottom",
-        "front": "blocks/pumpkin_face_off",
-        "side": "blocks/pumpkin_side"
-    }
+ "parent": "block/cube_bottom_top",
+ "textures": {
+  "top": "block/pumpkin_top",
+  "bottom": "block/pumpkin_bottom",
+  "side": "block/pumpkin_side"
+ }
 }

@@ -1,0 +1,420 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:damaged",
+  "on_true": {
+   "type": "minecraft:model",
+   "model": "item/wooden_shovel"
+  },
+  "on_false": {
+   "type": "minecraft:range_dispatch",
+   "property": "minecraft:damage",
+   "normalize": true,
+   "fallback": {
+    "type": "minecraft:model",
+    "model": "item/wooden_shovel"
+   },
+   "entries": [
+    {
+     "threshold": 0.016666666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/ak-47"
+     }
+    },
+    {
+     "threshold": 0.03333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/196"
+     }
+    },
+    {
+     "threshold": 0.05,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m1911"
+     }
+    },
+    {
+     "threshold": 0.06666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/aug"
+     }
+    },
+    {
+     "threshold": 0.08333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/bar"
+     }
+    },
+    {
+     "threshold": 0.1,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/fn_fal"
+     }
+    },
+    {
+     "threshold": 0.11666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/fn_scar"
+     }
+    },
+    {
+     "threshold": 0.13333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/g3"
+     }
+    },
+    {
+     "threshold": 0.15,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/luger"
+     }
+    },
+    {
+     "threshold": 0.16666666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/leeenfield"
+     }
+    },
+    {
+     "threshold": 0.18333333333333332,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m1a1thompson"
+     }
+    },
+    {
+     "threshold": 0.2,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m1garand"
+     }
+    },
+    {
+     "threshold": 0.21666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m16"
+     }
+    },
+    {
+     "threshold": 0.23333333333333334,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m21"
+     }
+    },
+    {
+     "threshold": 0.25,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m60"
+     }
+    },
+    {
+     "threshold": 0.26666666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m202"
+     }
+    },
+    {
+     "threshold": 0.2833333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m1903"
+     }
+    },
+    {
+     "threshold": 0.3,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/m1911"
+     }
+    },
+    {
+     "threshold": 0.31666666666666665,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/makarov"
+     }
+    },
+    {
+     "threshold": 0.3333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/miniuzi"
+     }
+    },
+    {
+     "threshold": 0.35,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/mosinnagant"
+     }
+    },
+    {
+     "threshold": 0.36666666666666664,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/mp5"
+     }
+    },
+    {
+     "threshold": 0.3833333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/mp40"
+     }
+    },
+    {
+     "threshold": 0.4,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/p90"
+     }
+    },
+    {
+     "threshold": 0.4166666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/p250"
+     }
+    },
+    {
+     "threshold": 0.43333333333333335,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/rpg"
+     }
+    },
+    {
+     "threshold": 0.45,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/rpk"
+     }
+    },
+    {
+     "threshold": 0.4666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/usp40"
+     }
+    },
+    {
+     "threshold": 0.48333333333333334,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.5,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.5166666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.5333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.55,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.5666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.5833333333333334,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.6,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.6166666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.6333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.65,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.6666666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.6833333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.7,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.7166666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.7333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.75,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.7666666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.7833333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.8,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.8166666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.8333333333333334,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.85,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.8666666666666667,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.8833333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.9,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.9166666666666666,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.9333333333333333,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    },
+    {
+     "threshold": 0.95,
+     "model": {
+      "type": "minecraft:model",
+      "model": "item/wooden_shovel"
+     }
+    }
+   ]
+  }
+ }
+}
