@@ -1,0 +1,18 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "minecraft:font/navycraft_signs.png",
+   "height": 10,
+   "ascent": 8,
+   "chars": [
+    "\u2693\u26f5\u25d3\u2708\u2722\u26df\u26eb\u2638",
+    "\u26ef\u2699\u26a1\u2604\u2739\u2756\u273a\u2316",
+    "\u2295\u23fa\u2622\u23cf\u25c9\u25ce\u26e8\u229b",
+    "\u25cd\u25d0\u25d1\u25d2\u260a\u2315\u23ec\u26c1",
+    "\u26c0\u260e\u2301\u26a0\u2611\u2691\u270e\u2710",
+    "\u2716\u2399\u2605\u263a\u262e\u2620\u231b\u2694"
+   ]
+  }
+ ]
+}
