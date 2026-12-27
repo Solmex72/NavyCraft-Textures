@@ -27,3 +27,27 @@ and hanging signs are plain signs.
 
 All of it is painted by a script (`signs.py`) from the plugin's table, `SignKind.java`: a new kind of sign needs a picture there, then
 run it again. Do not edit these pictures by hand.
+
+## Ship blocks
+Glazed terracotta is the ship builder's block. Ores and slime look as in Minecraft again. The names are in `lang/`; commands still take Minecraft's names.
+
+| Glazed terracotta | Is a |
+|---|---|
+| white | Computer |
+| light gray | Sonar Console |
+| gray | Brass Dial |
+| black | Electronics Rack |
+| brown | White Air Vent |
+| red | Black Air Vent |
+| orange | Ammunition Crate |
+| green | Supply Crate |
+| lime | Control Panel |
+| yellow | Hazard Stripes |
+| magenta | Porthole |
+| pink | Life Ring |
+| cyan | Pipes |
+| purple | Fuse Box |
+| blue | Gauge Panel |
+| light blue | Warhead Core |
+
+The bone block is the periscope base. `shipblocks.py` paints the new ones and writes models and names.
