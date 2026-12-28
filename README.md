@@ -51,3 +51,29 @@ Glazed terracotta is the ship builder's block. Ores and slime look as in Minecra
 | light blue | Warhead Core |
 
 The bone block is the periscope base. `shipblocks.py` paints the new ones and writes models and names.
+
+## Combat blocks
+There is no Nether or End on the server, so blocks of those dimensions, and every other block that does not occur in nature and had no
+picture here before, are building material for ships, aircraft, helicopters, tanks and submarines. Pictures the pack had already are unchanged.
+All blocks have a new name in `lang/`; commands still take Minecraft's names.
+
+| Blocks | Are |
+|---|---|
+| copper | bare aluminium aircraft skin |
+| exposed copper | haze gray naval steel |
+| weathered copper | olive drab tank armour (chiseled: reactive armour) |
+| oxidized copper | submarine black (cut: anechoic tiles) |
+| deepslate, blackstone | dark warship steel, welded strakes, non-skid deck, hatches |
+| tuff | field gray tank armour |
+| crimson | red antifouling hull, fire mains, fire door |
+| warped | green cockpit panels, cable and hydraulic trunks, avionics |
+| mud, resin, calcite | desert sand and sandbags, primer and fuel cells, white aircraft skin |
+| cinnabar, sulfur, packed ice and snow bricks | woodland, desert, digital naval, dazzle and winter camouflage |
+| cherry, bamboo, pale oak, mangrove, poplar planks | canvas skin, teak deck, pale deck, tarred deck, olive planks |
+| stripped logs, basalt | gun barrels, torpedo, missile, tyres, fuel drum, periscope tube, exhaust, tank tracks |
+| shelves | racks for rifles, shells, missiles, tools, charts, first aid |
+| work tables, furnaces, crafter, observer, lectern | torpedo bench, boiler, diesel engine, missile launch computer, camera, helm |
+| froglights, candles, lanterns, bulbs | floodlights, sonar display, engine glow, signal and battle lamps |
+| nether plants and vines | valves, ventilators, antennas, hanging cables |
+
+Copper ages: unwaxed blocks turn into the next colour in time. Wax them (honeycomb), or use the waxed ones, named "(Sealed)".
