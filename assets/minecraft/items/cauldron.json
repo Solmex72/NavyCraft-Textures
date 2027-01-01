@@ -1,0 +1,20 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:component",
+  "predicate": "minecraft:custom_data",
+  "value": {
+   "PublicBukkitValues": {
+    "machines:item": "GAS_TANK"
+   }
+  },
+  "on_true": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/machines_gas_tank"
+  },
+  "on_false": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/cauldron"
+  }
+ }
+}

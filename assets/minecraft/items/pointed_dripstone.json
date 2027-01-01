@@ -1,0 +1,48 @@
+{
+ "model": {
+  "type": "minecraft:condition",
+  "property": "minecraft:component",
+  "predicate": "minecraft:custom_data",
+  "value": {
+   "PublicBukkitValues": {
+    "machines:item": "BASIC_BIT"
+   }
+  },
+  "on_true": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/machines_basic_bit"
+  },
+  "on_false": {
+   "type": "minecraft:condition",
+   "property": "minecraft:component",
+   "predicate": "minecraft:custom_data",
+   "value": {
+    "PublicBukkitValues": {
+     "machines:item": "ADVANCED_BIT"
+    }
+   },
+   "on_true": {
+    "type": "minecraft:model",
+    "model": "minecraft:item/machines_advanced_bit"
+   },
+   "on_false": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": {
+     "PublicBukkitValues": {
+      "machines:item": "REINFORCED_BIT"
+     }
+    },
+    "on_true": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/machines_reinforced_bit"
+    },
+    "on_false": {
+     "type": "minecraft:model",
+     "model": "minecraft:item/pointed_dripstone"
+    }
+   }
+  }
+ }
+}

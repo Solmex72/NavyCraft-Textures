@@ -77,3 +77,8 @@ All blocks have a new name in `lang/`; commands still take Minecraft's names.
 | nether plants and vines | valves, ventilators, antennas, hanging cables |
 
 Copper ages: unwaxed blocks turn into the next colour in time. Wax them (honeycomb), or use the waxed ones, named "(Sealed)".
+
+## Machines
+The items of the plugin Machines are flint that looks like another item. Oil barrel, gas tank, fuel canister and the three drill bits have pictures of their own
+(`textures/item/machines_*.png`): the files in `items/` ask for the mark of the plugin (`machines:item`), so real barrels, cauldrons, lava buckets and dripstone
+keep their looks. `machines.py` paints them and writes the models.
